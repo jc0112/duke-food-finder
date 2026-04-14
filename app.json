@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "DukeFoodFinder",
+    "slug": "DukeFoodFinder",
+    "scheme": "app",
+    "android": {
+      "package": "com.dukefoodfinder.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dukefoodfinder.app",
+
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "DukeFoodFinder uses your location so you can post and find nearby food.",
+        "NSPhotoLibraryUsageDescription": "DukeFoodFinder needs photo access so you can upload food pictures to your post."
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-web-browser",
+      "expo-image-picker",
+      "expo-location"
+    ]
+  }
+}
